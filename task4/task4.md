@@ -1,6 +1,6 @@
 # FMDV GTP'27
 
-### Task 3- Sensor Report
+### Task 4- Sensor Report
 
 
 
@@ -20,5 +20,5 @@ The report should be written in IEEE format. Make sure you attach the submitted 
 
 Start: 10/10/2026, 18:00
 
-Deadline: 21/10/2026, 17:59
+Deadline: 21/10/2026, 23:59
 
